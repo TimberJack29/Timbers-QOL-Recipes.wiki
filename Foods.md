@@ -1,2 +1,2 @@
 ## Golden Apple
-<img width="678" height="343" alt="image" src="https://github.com/user-attachments/assets/e09ce18c-e2c8-4225-8b77-072cc1edf41f" />
+<img width="704" height="304" alt="golden_apple (1)" src="https://github.com/user-attachments/assets/cc5a2948-6bbf-4826-aeb1-88d8b247e5b8" />
